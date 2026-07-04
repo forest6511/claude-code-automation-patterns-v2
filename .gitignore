@@ -1,3 +1,6 @@
 .DS_Store
 *.log
 node_modules/
+
+# サンプルとして意図的に含める CLAUDE.md（グローバル gitignore 対策）
+!CLAUDE.md
