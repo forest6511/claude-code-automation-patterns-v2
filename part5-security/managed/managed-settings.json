@@ -9,8 +9,8 @@
       "Read(//etc/**)",
       "Read(~/.*)"
     ],
-    "allow": []
+    "allow": [],
+    "disableBypassPermissionsMode": "disable"
   },
-  "disableBypassPermissionsMode": "disable",
   "allowManagedPermissionRulesOnly": true
 }

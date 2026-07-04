@@ -8,7 +8,10 @@
       "Read(./credentials/**)",
       "Edit(./.env)",
       "Edit(./.env.*)",
-      "Edit(./secrets/**)"
+      "Edit(./secrets/**)",
+      "Write(./.env)",
+      "Write(./.env.*)",
+      "Write(./secrets/**)"
     ]
   }
 }

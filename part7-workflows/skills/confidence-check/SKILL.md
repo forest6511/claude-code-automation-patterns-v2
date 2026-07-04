@@ -1,6 +1,6 @@
 ---
 name: confidence-check
-description: 実装前チェックリスト。5項目を90%以上クリアしてから実装を開始。
+description: 実装前チェックリスト。5項目を80%以上クリアしてから実装を開始。
   新機能・大規模変更の前に必ず実行すること。
 disable-model-invocation: true
 ---
@@ -36,7 +36,7 @@ disable-model-invocation: true
 
 ## スコア計算
 - PASS 数: N / 5
-- 90% 以上（4 / 5 以上）→ 実装開始 OK
+- 80% 以上（4 / 5 以上）→ 実装開始 OK
 - 60% 以下（2 / 5 以下）→ 実装停止・再調査
 
 FAIL / SKIP の項目について、理由と対処策を列挙してください。

@@ -20,8 +20,8 @@ disable-model-invocation: true
 - 作業はこの worktree で行います
 
 ## Step 3: Plan（/confidence-check を実行）
-- 実装前チェックリストを完了してください（T59 参照）
-- 90% 以上で次のステップへ進みます
+- 実装前チェックリストを完了してください（T58 参照）
+- 80% 以上で次のステップへ進みます
 
 ## Step 4: Subagent
 - 調査・探索タスクを Explore エージェントに委譲してください

@@ -3,12 +3,12 @@
   "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-  <key>disableBypassPermissionsMode</key>
-  <string>disable</string>
   <key>allowManagedPermissionRulesOnly</key>
   <true/>
   <key>permissions</key>
   <dict>
+    <key>disableBypassPermissionsMode</key>
+    <string>disable</string>
     <key>deny</key>
     <array>
       <string>Bash(git push --force *)</string>

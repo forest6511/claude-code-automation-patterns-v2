@@ -14,7 +14,7 @@ if [ -n "$UNCOMMITTED" ] || [ -n "$STAGED" ]; then
   ISSUES+=("未コミットの変更があります")
 fi
 # TODO コメントの残数チェック
-TODO_COUNT=$(grep -r "<!-- TODO -->" chapters/ 2>/dev/null | wc -l | tr -d ' ')
+TODO_COUNT=$(grep -rn "TODO\|FIXME" src/ 2>/dev/null | wc -l | tr -d ' ')
 if [ "$TODO_COUNT" -gt 0 ]; then
   ISSUES+=("TODO マーカーが ${TODO_COUNT} 件残っています")
 fi
